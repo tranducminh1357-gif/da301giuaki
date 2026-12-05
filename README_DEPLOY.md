@@ -1,14 +1,14 @@
 # Hướng dẫn Chạy cục bộ & Triển khai 1 lần lên Vercel — DA301 Đề 01
 
 **Dự án:** Minh Quang Retail — Margin Diagnosis AI Agent (DA301 Đề 01)  
-**URL Triển khai trực tuyến:** `[DÁN URL VERCEL CỦA BẠN TẠI ĐÂY SAU KHI DEPLOY]`  
+**URL Triển khai trực tuyến:** `https://da301giuaki.vercel.app`  
 **Tài khoản đăng nhập:** Không yêu cầu đăng nhập (mở công khai cho giảng viên kiểm thử trực tiếp).
 
 ---
 
 ## 1. Kiến trúc tối ưu cho Vercel Serverless
-- **Backend (`api/index.py` + `skills/`):** Thuần **100% thư viện chuẩn Python** (`csv`, `decimal.Decimal` với `ROUND_HALF_UP`, `math`, `json`, `io`, `zipfile`, `http.server`). Không cài `pandas`/`matplotlib` trên runtime Vercel → dung lượng triển khai siêu nhẹ (~10 MB, tránh lỗi giới hạn 250 MB) và chạy trọn `48,480` dòng giao dịch + `72,202` sự kiện trong **~3–4 giây**.
-- **Frontend (`web/`):** Giao diện 4 Tab responsive bằng HTML + Tailwind CDN + **Chart.js 4** vẽ biểu đồ tương tác trực tiếp từ JSON trả về của phiên chạy thật (không hardcode bất kỳ con số nào).
+- **Backend (`api/index.py` + `skills/`):** Thuần **100% thư viện chuẩn Python** chuẩn PEP-3333 WSGI (`app(environ, start_response)` dùng `csv`, `decimal.Decimal` với `ROUND_HALF_UP`, `math`, `json`, `io`, `zipfile`). Không cài `pandas`/`matplotlib` trên runtime Vercel → dung lượng triển khai siêu nhẹ (~10 MB, tránh lỗi giới hạn 250 MB) và chạy trọn `48,480` dòng giao dịch + `72,202` sự kiện trong **~3–4 giây**.
+- **Frontend (`public/` & `web/`):** Giao diện 4 Tab responsive bằng HTML + Tailwind CDN + **Chart.js 4** vẽ biểu đồ tương tác trực tiếp từ JSON trả về của phiên chạy thật (không hardcode bất kỳ con số nào). Thư mục `public/` giúp Vercel phục vụ trực tiếp qua Edge CDN (có dự phòng trong `api/index.py`).
 - **Lưu trữ phiên tải về:** Ghi vào `/tmp/da301_sessions/<session_id>/` (tương thích hệ thống tệp read-only của Vercel) kèm cơ chế dự phòng stateless khi container tái khởi động.
 
 ---
@@ -51,7 +51,7 @@ pytest -v
      ```
 2. **Import vào Vercel:**
    - Truy cập https://vercel.com/new → đăng nhập bằng GitHub → chọn repository `da301-de01-minhquang-agent` → bấm **Import**.
-   - **Không cần sửa Framework Preset, Build Command hay Output Directory** vì `vercel.json` đã khai báo sẵn `outputDirectory: "web"`, `rewrites: /api/(.*) -> /api/index.py` và `includeFiles`.
+   - **Không cần sửa Framework Preset, Build Command hay Output Directory** vì `vercel.json` đã khai báo sẵn `excludeFiles` và `rewrites: /api/(.*) -> /api/index.py`, còn `public/` được Vercel tự động phục vụ tại `/`.
    - Bấm **Deploy** và chờ ~30–45 giây.
 3. **Xác nhận sau khi Deploy:**
    - Mở URL dạng `https://<ten-du-an>.vercel.app`.

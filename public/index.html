@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DA301 Đề 01 — Minh Quang Margin Diagnosis AI Agent</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Top Header -->
+  <header class="bg-slate-900 text-white border-b border-slate-800 sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg bg-blue-600 flex items-center justify-center font-bold text-sm tracking-tight">MQ</div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold leading-tight">Minh Quang Retail — Margin Diagnosis AI Agent</h1>
+          <p class="text-xs text-slate-300">DA301 Đề 01 · 4-Skill Live Python Engine (Zero Hardcode · Decimal ROUND_HALF_UP)</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span id="sessionBadge" class="px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700">Chưa chạy phiên</span>
+        <span id="runtimeBadge" class="px-2.5 py-1 rounded-full bg-emerald-950 text-emerald-300 border border-emerald-800 hidden"></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Tabs -->
+  <nav class="bg-white border-b border-slate-200 sticky top-[62px] z-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap gap-2">
+      <button data-tab="tab1" class="tab-btn active px-3.5 py-2 rounded-lg border border-transparent text-sm text-slate-700 hover:bg-slate-100">
+        1. Dữ liệu & Điều phối Agent
+      </button>
+      <button data-tab="tab2" class="tab-btn px-3.5 py-2 rounded-lg border border-transparent text-sm text-slate-700 hover:bg-slate-100">
+        2. Chất lượng dữ liệu & EDA
+      </button>
+      <button data-tab="tab3" class="tab-btn px-3.5 py-2 rounded-lg border border-transparent text-sm text-slate-700 hover:bg-slate-100">
+        3. KPI & Chẩn đoán Q3 vs Q4
+      </button>
+      <button data-tab="tab4" class="tab-btn px-3.5 py-2 rounded-lg border border-transparent text-sm text-slate-700 hover:bg-slate-100">
+        4. Tải sản phẩm & Nhật ký kiểm thử
+      </button>
+    </div>
+  </nav>
+
+  <!-- Global Alert Banner (Fail-safe Error / Status) -->
+  <div id="globalBanner" class="max-w-7xl mx-auto w-full px-4 sm:px-6 mt-4 hidden"></div>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto w-full px-4 sm:px-6 py-5 flex-1 space-y-6">
+
+    <!-- ==================== TAB 1: ORCHESTRATOR ==================== -->
+    <section id="tab1" class="tab-panel space-y-5">
+      <!-- Data Source + Trigger Panel -->
+      <div class="card p-5 space-y-4">
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900">Chọn nguồn dữ liệu & Kích hoạt AI Agent</h2>
+            <p class="text-sm text-slate-600 mt-0.5">Toàn bộ chỉ số, bảng và biểu đồ được tính trực tiếp từ 4 Skills Python chạy thật theo từng phiên (session).</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button id="btnRunDefault" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm transition">
+              <span>Chạy bộ dữ liệu gốc Đề 01 (48,480 dòng)</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 pt-2 border-t border-slate-100">
+          <!-- Upload Custom CSV -->
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-slate-900">Tải lên tệp CSV mới (Hỗ trợ cả schema source_A & source_B)</h3>
+              <span class="text-xs px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-medium">Live Upload</span>
+            </div>
+            <p class="text-xs text-slate-600">Giảng viên có thể chọn bất kỳ tệp CSV giao dịch nào theo cấu trúc <code>source_A</code> hoặc <code>source_B</code> (<code>src_*</code>). Hệ thống tự động ánh xạ qua <code>schema_mapping.json</code> và kiểm tra đủ 12 cột bắt buộc.</p>
+            <div class="flex flex-wrap items-center gap-2">
+              <input id="csvFileInput" type="file" accept=".csv,text/csv" class="block text-xs text-slate-700 file:mr-3 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-slate-900 file:text-white hover:file:bg-slate-700" />
+              <button id="btnRunUpload" class="px-3.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition">
+                Chạy Agent trên tệp tải lên
+              </button>
+            </div>
+          </div>
+
+          <!-- 2 Mandatory Interactive Verification Demo Buttons -->
+          <div class="p-4 rounded-xl bg-amber-50/70 border border-amber-200 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-slate-900">Kiểm thử trực tiếp theo yêu cầu Task 5</h3>
+              <span class="text-xs px-2 py-0.5 rounded bg-amber-200 text-amber-900 font-medium">Demo trực tuyến</span>
+            </div>
+            <p class="text-xs text-slate-700">Kích hoạt trực tiếp hai kịch bản kiểm thử bắt buộc ngay trên trình duyệt mà không làm hỏng dữ liệu gốc:</p>
+            <div class="flex flex-wrap gap-2">
+              <button id="btnReplayDemo" class="px-3.5 py-2 rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold transition">
+                Chạy thử Replay Idempotency (replay_batch.csv x2)
+              </button>
+              <button id="btnFailsafeDemo" class="px-3.5 py-2 rounded-lg bg-red-600 hover:bg-red-700 text-white text-xs font-semibold transition">
+                Giả lập lỗi thiếu cột bắt buộc (Fail-safe)
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4-Skill Pipeline Execution Progress -->
+      <div class="card p-5 space-y-3">
+        <div class="flex items-center justify-between">
+          <h3 class="text-base font-bold text-slate-900">Tiến trình thực thi 4 Skills (Orchestrator)</h3>
+          <span id="totalTimeLabel" class="text-xs font-mono text-slate-600">Tổng thời gian: --</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3" id="skillsGrid">
+          <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50" data-skill="data_prep">
+            <div class="flex justify-between items-center"><span class="text-xs font-bold uppercase text-blue-700">Skill 1</span><span class="skill-time text-xs font-mono text-slate-500">--</span></div>
+            <div class="font-semibold text-sm mt-1">data_prep_skill</div>
+            <div class="text-xs text-slate-600 mt-0.5">Chuẩn hóa, khử trùng, cách ly, nối bảng & tiền tổng hợp events</div>
+          </div>
+          <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50" data-skill="eda">
+            <div class="flex justify-between items-center"><span class="text-xs font-bold uppercase text-teal-700">Skill 2</span><span class="skill-time text-xs font-mono text-slate-500">--</span></div>
+            <div class="font-semibold text-sm mt-1">eda_skill</div>
+            <div class="text-xs text-slate-600 mt-0.5">Thống kê mô tả (ddof=1), xu hướng, Spearman/Pearson & ngoại lai</div>
+          </div>
+          <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50" data-skill="kpi">
+            <div class="flex justify-between items-center"><span class="text-xs font-bold uppercase text-indigo-700">Skill 3</span><span class="skill-time text-xs font-mono text-slate-500">--</span></div>
+            <div class="font-semibold text-sm mt-1">kpi_skill</div>
+            <div class="text-xs text-slate-600 mt-0.5">5 KPI chung + 1 KPI SUPPORT, gộp tháng–đơn vị trước khi nối chỉ tiêu</div>
+          </div>
+          <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50" data-skill="diagnosis">
+            <div class="flex justify-between items-center"><span class="text-xs font-bold uppercase text-rose-700">Skill 4</span><span class="skill-time text-xs font-mono text-slate-500">--</span></div>
+            <div class="font-semibold text-sm mt-1">diagnosis_skill</div>
+            <div class="text-xs text-slate-600 mt-0.5">Phân rã ΔGP Q3→Q4 trên 4+ chiều độc lập, Shapley Bridge & bảo hành</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Quality Gates Status Table -->
+      <div class="card p-5 space-y-3">
+        <h3 class="text-base font-bold text-slate-900">Trạng thái 4 Chốt kiểm tra chất lượng (Quality Gates 1–4)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left data-table">
+            <thead>
+              <tr>
+                <th>Chốt kiểm tra</th>
+                <th>Skill phụ trách</th>
+                <th>Trạng thái</th>
+                <th>Chi tiết đối soát phiên hiện tại</th>
+              </tr>
+            </thead>
+            <tbody id="gatesTableBody">
+              <tr><td colspan="4" class="text-slate-500 text-center py-4">Bấm "Chạy bộ dữ liệu gốc Đề 01" để xem kết quả 4 chốt kiểm tra.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Replay Idempotency x2 Results Box (Hidden until triggered) -->
+      <div id="replayResultBox" class="card p-5 space-y-3 border-teal-300 bg-teal-50/40 hidden">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-base font-bold text-teal-950">Kết quả Kiểm thử Replay Idempotency (replay_batch.csv × 2 lần liên tiếp)</h3>
+          <span id="replayStatusBadge" class="px-2.5 py-1 rounded-full text-xs font-bold badge-pass">PASS</span>
+        </div>
+        <p class="text-xs text-teal-900">Nạp <code>replay_batch.csv</code> (1.000 đơn tháng <code>2026-01</code> + 50 đơn trùng lịch sử 2025) 2 lần liên tiếp trên bản sao phiên làm việc. Chứng minh không tăng trùng khóa, lịch sử 2025 bất biến, và tháng <code>2026-01</code> chưa có chỉ tiêu trả về <strong>NA</strong> (không phải 0%).</p>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left data-table bg-white rounded-lg overflow-hidden">
+            <thead>
+              <tr>
+                <th>Tiêu chí đối chiếu</th>
+                <th class="text-right">Lần 1 (Base + Replay ×1)</th>
+                <th class="text-right">Lần 2 (Base + Replay ×2)</th>
+                <th class="text-center">Khớp?</th>
+              </tr>
+            </thead>
+            <tbody id="replayTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Executive Quick Summary Cards (shows live results preserved during failsafe!) -->
+      <div id="heroKpiStrip" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 hidden"></div>
+    </section>
+
+    <!-- ==================== TAB 2: DATA QUALITY & EDA ==================== -->
+    <section id="tab2" class="tab-panel hidden space-y-5">
+      <!-- Reconciliation Cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5" id="reconCards"></div>
+
+      <!-- Descriptive Stats Strip -->
+      <div class="card p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-base font-bold text-slate-900">Thống kê mô tả Doanh thu giao dịch COMPLETED năm 2025</h3>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 font-medium">Quy ước độ lệch chuẩn: Mẫu (ddof = 1) · Đơn vị: VNĐ (không gồm VAT)</span>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2.5" id="descStatsGrid"></div>
+      </div>
+
+      <!-- 4 Interactive Charts -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <div class="card p-4 space-y-2">
+          <h4 class="text-sm font-bold text-slate-900">Biểu đồ 1: Phân phối doanh thu COMPLETED (Mean vs. Median · ddof=1)</h4>
+          <p class="text-xs text-slate-500" id="distSubtitle">Mean lớn hơn Median do đuôi phải chứa các đơn hàng B2B/số lượng lớn hợp lệ được giữ lại.</p>
+          <div class="chart-wrap"><canvas id="chartDist"></canvas></div>
+        </div>
+        <div class="card p-4 space-y-2">
+          <h4 class="text-sm font-bold text-slate-900">Biểu đồ 2: Xu hướng Doanh thu, Lợi nhuận gộp & Biên gộp theo 12 tháng 2025</h4>
+          <p class="text-xs text-slate-500">Biên lợi nhuận gộp giảm mạnh từ tháng 10–12/2025 (Q4) dù doanh thu vẫn quanh 35–36 tỷ/tháng.</p>
+          <div class="chart-wrap"><canvas id="chartMonthly"></canvas></div>
+        </div>
+        <div class="card p-4 space-y-2">
+          <h4 class="text-sm font-bold text-slate-900">Biểu đồ 3: So sánh Doanh thu & Lợi nhuận gộp theo Nhóm sản phẩm & Kênh</h4>
+          <div class="flex gap-2">
+            <button id="btnGroupCat" class="px-2.5 py-1 text-xs rounded-md bg-slate-900 text-white font-medium">Theo Category</button>
+            <button id="btnGroupCh" class="px-2.5 py-1 text-xs rounded-md bg-slate-100 text-slate-700 font-medium">Theo Channel</button>
+          </div>
+          <div class="chart-wrap"><canvas id="chartGroup"></canvas></div>
+        </div>
+        <div class="card p-4 space-y-2">
+          <h4 class="text-sm font-bold text-slate-900">Biểu đồ 4: Quan hệ discount_rate vs. gross_margin từng giao dịch</h4>
+          <p class="text-xs text-slate-600 font-medium" id="corrSubtitle">Spearman ρ = -- · Pearson r = -- · n_pairs = --</p>
+          <div class="chart-wrap"><canvas id="chartScatter"></canvas></div>
+        </div>
+      </div>
+
+      <!-- Quarantine Breakdown & Retained Valid Outliers -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <div class="card p-5 space-y-3">
+          <h3 class="text-base font-bold text-slate-900">Phân loại lý do cách ly (Quarantine)</h3>
+          <div class="overflow-x-auto max-h-80">
+            <table class="w-full text-left data-table">
+              <thead><tr><th>Mã lý do cách ly</th><th class="text-right">Số lượt ghi nhận</th></tr></thead>
+              <tbody id="quarantineTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card p-5 space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-slate-900">Top Ngoại lai hợp lệ được giữ lại (Quy tắc 4)</h3>
+            <span id="outlierCountBadge" class="text-xs px-2 py-0.5 rounded bg-amber-100 text-amber-900 font-semibold">--</span>
+          </div>
+          <p class="text-xs text-slate-600">Không xóa bản ghi chỉ vì doanh thu lớn; đánh dấu bằng ngưỡng IQR và kiểm tra đầy đủ khóa ngoại & đơn giá hợp lệ.</p>
+          <div class="overflow-x-auto max-h-72">
+            <table class="w-full text-left data-table">
+              <thead><tr><th>Mã GD</th><th>Ngày</th><th>Kênh</th><th>Nhóm</th><th class="text-right">SL</th><th class="text-right">Doanh thu (VNĐ)</th></tr></thead>
+              <tbody id="outliersTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: KPI & DIAGNOSIS Q3 VS Q4 ==================== -->
+    <section id="tab3" class="tab-panel hidden space-y-5">
+      <!-- KPI Q3 vs Q4 Table -->
+      <div class="card p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-base font-bold text-slate-900">Bảng 5 KPI chung + 1 KPI riêng Mục 5 (So sánh Q3 vs. Q4/2025)</h3>
+            <p class="text-xs text-slate-600">Tất cả tỷ lệ đều tính theo tỷ số của tổng (ratio of sums), không trung bình cộng tỷ lệ. Mẫu số = 0 hoặc thiếu chỉ tiêu trả về <code>NA</code>.</p>
+          </div>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-blue-50 text-blue-800 border border-blue-200 font-semibold">Không VAT · Lợi nhuận gộp chưa trừ định phí</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left data-table">
+            <thead>
+              <tr>
+                <th>Chỉ tiêu KPI</th>
+                <th class="text-right">Q3/2025</th>
+                <th class="text-right">Q4/2025</th>
+                <th class="text-right">Thay đổi (Δ)</th>
+                <th class="text-right">% QoQ</th>
+                <th>Công thức chuẩn</th>
+              </tr>
+            </thead>
+            <tbody id="kpiQ3Q4Body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Shapley Bridge + Interactive 4-Dimension Switcher -->
+      <div class="card p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="text-base font-bold text-slate-900">Phân rã Biến động Lợi nhuận gộp Q3 → Q4/2025 (<span id="deltaGpHeader" class="text-red-600">--</span>)</h3>
+            <p class="text-xs text-slate-600 mt-0.5" id="shapleyBridgeNote">Shapley Bridge: Margin Effect --% · Revenue Effect --%</p>
+          </div>
+          <span id="dimReconcilBadge" class="px-3 py-1 rounded-full text-xs font-bold badge-pass">Đối soát chiều hiện tại: 0 VNĐ</span>
+        </div>
+
+        <!-- Warning: Do NOT sum across dimensions -->
+        <div class="p-3 rounded-lg bg-amber-50 border border-amber-300 text-xs text-amber-950 flex items-start gap-2">
+          <span class="font-bold">Cảnh báo quản trị:</span>
+          <span>Mỗi chiều bên dưới (Kênh, Nhóm SP, Vùng/Cửa hàng, Phân khúc) phân rã <strong>độc lập 100%</strong> biến động tổng ΔGP. <strong>Tuyệt đối không cộng gộp</strong> số đóng góp của 2 chiều khác nhau (ví dụ: không cộng MARKETPLACE + NAM + PHONE).</span>
+        </div>
+
+        <!-- Dimension Switcher Buttons -->
+        <div class="flex flex-wrap gap-2" id="dimButtons">
+          <button data-dim="channel" class="dim-pill active px-3.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold">Theo Kênh (Channel)</button>
+          <button data-dim="category" class="dim-pill px-3.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold">Theo Nhóm sản phẩm (Category)</button>
+          <button data-dim="region" class="dim-pill px-3.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold">Theo Vùng (Region)</button>
+          <button data-dim="store" class="dim-pill px-3.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold">Top 10 Cửa hàng giảm sâu</button>
+          <button data-dim="segment" class="dim-pill px-3.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold">Theo Phân khúc (Segment)</button>
+          <button data-dim="region_x_channel" class="dim-pill px-3.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold">Điểm nóng Vùng × Kênh</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-5">
+          <div class="lg:col-span-2">
+            <div class="chart-wrap-tall"><canvas id="chartDecomp"></canvas></div>
+          </div>
+          <div class="lg:col-span-3 overflow-x-auto">
+            <table class="w-full text-left data-table">
+              <thead>
+                <tr>
+                  <th>Nhóm</th>
+                  <th class="text-right">GP Q3</th>
+                  <th class="text-right">GP Q4</th>
+                  <th class="text-right">ΔGP (VNĐ)</th>
+                  <th class="text-right">Đóng góp %</th>
+                  <th class="text-right">Biên Q3→Q4</th>
+                  <th class="text-right">CK Q3→Q4</th>
+                  <th class="text-right">C2L Q3→Q4</th>
+                </tr>
+              </thead>
+              <tbody id="decompTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Warranty SUPPORT KPI & Interpretation Limits -->
+      <div class="card p-5 space-y-4">
+        <h3 class="text-base font-bold text-slate-900">KPI Mục 5: Tỷ lệ liên hệ bảo hành (SUPPORT) & event_score_mean theo Nhóm sản phẩm</h3>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          <div class="lg:col-span-2 overflow-x-auto">
+            <table class="w-full text-left data-table">
+              <thead>
+                <tr>
+                  <th>Nhóm sản phẩm</th>
+                  <th class="text-right">Đơn COMPLETED</th>
+                  <th class="text-right">Đơn có SUPPORT</th>
+                  <th class="text-right">Tỷ lệ bảo hành (%)</th>
+                  <th class="text-right">Q3 → Q4 (%)</th>
+                  <th class="text-right">event_score_mean</th>
+                </tr>
+              </thead>
+              <tbody id="warrantyTableBody"></tbody>
+            </table>
+          </div>
+          <div class="p-4 rounded-xl bg-rose-50 border border-rose-200 space-y-2 text-xs text-rose-950">
+            <h4 class="font-bold text-sm text-rose-900">Hộp cảnh báo Giới hạn Diễn giải (DATA_DICTIONARY.md)</h4>
+            <ul class="list-disc pl-4 space-y-1.5">
+              <li><strong>SUPPORT ≠ Lỗi sản phẩm:</strong> Sự kiện <code>SUPPORT</code> ghi nhận mọi liên hệ sau bán (hướng dẫn sử dụng, kích hoạt bảo hành, hỏi đáp...), không đồng nghĩa tỷ lệ sản phẩm lỗi kỹ thuật.</li>
+              <li><strong>event_score giả lập (1–5):</strong> Phản ánh tiến trình/phản hồi thuận lợi mang tính giả lập, <strong>tuyệt đối không dùng đánh giá hiệu suất cá nhân nhân viên</strong>.</li>
+              <li><strong>Không gồm VAT & chưa trừ định phí:</strong> Doanh thu/giá vốn không gồm VAT; lợi nhuận gộp chưa trừ lương, mặt bằng hay chi phí marketing cố định.</li>
+              <li><strong>Tách biệt lô Replay:</strong> Dữ liệu <code>replay_batch.csv</code> (<code>2026-01</code>) không cộng vào KPI lịch sử 2025.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: DOWNLOADS & TASK 5 AUDIT ==================== -->
+    <section id="tab4" class="tab-panel hidden space-y-5">
+      <!-- Session File Downloads -->
+      <div class="card p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-base font-bold text-slate-900">Tải xuống sản phẩm CSV & Báo cáo sinh từ phiên chạy hiện tại (/tmp/)</h3>
+            <p class="text-xs text-slate-600">Mỗi tệp được sinh trực tiếp từ pipeline chạy thật ở phiên làm việc này (có dự phòng stateless trên Vercel Serverless).</p>
+          </div>
+          <button id="btnDownloadZip" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold">
+            Tải trọn bộ ZIP phiên hiện tại
+          </button>
+        </div>
+        <div id="downloadButtonsGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5"></div>
+      </div>
+
+      <!-- Task 5 Test Suite Summary & Benchmark -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="card p-5 space-y-2">
+          <h4 class="text-sm font-bold text-slate-900">Kết quả bộ kiểm thử Task 5 (pytest)</h4>
+          <div id="auditSummaryBox" class="text-xs text-slate-600 space-y-1">Đang tải bằng chứng kiểm thử...</div>
+        </div>
+        <div class="card p-5 lg:col-span-2 space-y-2">
+          <h4 class="text-sm font-bold text-slate-900">Đối soát độc lập 5 KPI (Tách rời hoàn toàn khỏi 4 Skills)</h4>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left data-table">
+              <thead><tr><th>KPI</th><th class="text-right">4 Skills</th><th class="text-right">Mã độc lập</th><th class="text-right">Sai lệch</th><th class="text-center">KQ</th></tr></thead>
+              <tbody id="indAuditBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- 10 Test Cases Table -->
+      <div class="card p-5 space-y-3">
+        <h3 class="text-base font-bold text-slate-900">Danh sách 10 Test Cases tự động (tests/test_agent_pipeline.py)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left data-table">
+            <thead><tr><th>Mã</th><th>Kịch bản kiểm thử</th><th>Đầu vào</th><th>Kết quả kỳ vọng</th><th>Kết quả thực tế</th><th class="text-center">KQ</th></tr></thead>
+            <tbody id="testCasesBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Bugfix Log (Before / After) -->
+      <div class="card p-5 space-y-3">
+        <h3 class="text-base font-bold text-slate-900">Nhật ký lỗi đã sửa Trước / Sau (outputs/audit_bugfix_log.md)</h3>
+        <div id="bugfixList" class="space-y-3"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white mt-8 py-4 text-center text-xs text-slate-500">
+    DA301 Đề 01 · Công ty bán lẻ công nghệ Minh Quang (Dữ liệu giả lập phục vụ học tập & kiểm tra) · Pure Python Stdlib + Chart.js
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

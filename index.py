@@ -1,46 +1,54 @@
-"""Vercel Serverless API Backend for DA301 De 01 Web AI Agent.
+"""Vercel Python Serverless Entrypoint (Pure-Stdlib PEP-3333 WSGI `app`).
 
-100% Python standard library (zero third-party runtime dependencies).
-Directly invokes the 4 verified Skills in `skills/` — zero hardcoded numbers.
-Writes session exports into `/tmp/da301_sessions/<session_id>/` (Vercel read-only FS safe)
-with stateless fallback for default De_01 downloads across cold containers.
+100% Python standard library — ZERO third-party runtime dependencies.
+Directly invokes the 4 verified Skills in `skills/` (zero hardcoded numbers).
+Serves all `/api/*` endpoints AND includes static fallback for `/`, `/app.js`, `/styles.css`
+so it works seamlessly regardless of Vercel CDN vs Function routing.
 """
 
 from __future__ import annotations
 
 import io
 import json
-import os
+import mimetypes
 import sys
 import tempfile
+import traceback
 import urllib.parse
 import uuid
 import zipfile
-from http.server import BaseHTTPRequestHandler
 from pathlib import Path
-from typing import Any, Dict, Optional, Tuple
+from typing import Any, Callable, Dict, Iterable, List, Optional, Tuple
 
-ROOT = Path(__file__).resolve().parent.parent
+
+def _find_project_root() -> Path:
+    candidates = [
+        Path(__file__).resolve().parent.parent,
+        Path.cwd(),
+        Path("/var/task"),
+    ]
+    for c in candidates:
+        if (c / "skills").is_dir() and (c / "Du_lieu" / "De_01").is_dir():
+            return c
+    return Path(__file__).resolve().parent.parent
+
+
+ROOT = _find_project_root()
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-
-from skills.data_prep_skill import (
-    SchemaValidationError,
-    load_reference_tables,
-    load_schema_mapping,
-)
-from skills.orchestrator import run_full_pipeline, run_replay_idempotency_test
 
 DATA_DIR = ROOT / "Du_lieu" / "De_01"
 TMP_SESSIONS_ROOT = Path(tempfile.gettempdir()) / "da301_sessions"
 
-# Warm-container cache for immutable reference tables (units, items, parties, targets, context, events)
+# Warm-container cache for immutable reference tables
 _REFS_CACHE: Optional[Dict[str, Any]] = None
 _SCHEMA_CACHE: Optional[Dict[str, Dict[str, str]]] = None
 
 
 def _get_cached_refs():
     global _REFS_CACHE, _SCHEMA_CACHE
+    from skills.data_prep_skill import load_reference_tables, load_schema_mapping
+
     if _SCHEMA_CACHE is None:
         _SCHEMA_CACHE = load_schema_mapping(DATA_DIR)
     if _REFS_CACHE is None:
@@ -73,6 +81,9 @@ def _write_summary_text(session_dir: Path, payload: Dict[str, Any]) -> None:
 
 
 def _handle_run(body: Dict[str, Any]) -> Tuple[int, Dict[str, Any]]:
+    from skills.data_prep_skill import SchemaValidationError
+    from skills.orchestrator import run_full_pipeline
+
     schema_cache, refs_cache = _get_cached_refs()
     mode = body.get("mode", "default")
     session_id = uuid.uuid4().hex[:12]
@@ -115,7 +126,6 @@ def _handle_run(body: Dict[str, Any]) -> Tuple[int, Dict[str, Any]]:
             "message": f"Lỗi thực thi pipeline: {exc}",
         }
 
-    # Build clean response payload (strip private internal lists)
     payload = {
         "session_id": session_id,
         "mode": mode,
@@ -133,6 +143,8 @@ def _handle_run(body: Dict[str, Any]) -> Tuple[int, Dict[str, Any]]:
 
 
 def _handle_replay() -> Tuple[int, Dict[str, Any]]:
+    from skills.orchestrator import run_replay_idempotency_test
+
     schema_cache, refs_cache = _get_cached_refs()
     rep = run_replay_idempotency_test(
         data_dir=DATA_DIR,
@@ -143,7 +155,6 @@ def _handle_replay() -> Tuple[int, Dict[str, Any]]:
 
 
 def _handle_failsafe() -> Tuple[int, Dict[str, Any]]:
-    """Run an actual pipeline call with a CSV missing `unit_price` to trigger real SchemaValidationError."""
     bad_csv = (
         "record_id,record_date,store_id,product_id,customer_id,channel,quantity,unit_cost,discount_rate,status,warranty_days\n"
         "FAILSAFE-001,2025-11-15,U014,P005,C00588,MARKETPLACE,2,3705000,0.20,COMPLETED,365\n"
@@ -161,10 +172,11 @@ def _handle_audit() -> Tuple[int, Dict[str, Any]]:
 
 
 def _resolve_download_bytes(session_id: str, filename: str, mode: str) -> Tuple[int, bytes, str]:
+    from skills.orchestrator import run_full_pipeline
+
     safe_name = Path(filename).name
     session_dir = TMP_SESSIONS_ROOT / Path(session_id).name if session_id else TMP_SESSIONS_ROOT / "_stateless"
 
-    # Stateless fallback on Vercel when /api/download hits a fresh serverless container for default dataset
     if not session_dir.exists() or (safe_name != "all_outputs.zip" and not (session_dir / safe_name).exists()):
         if mode == "default":
             schema_cache, refs_cache = _get_cached_refs()
@@ -208,94 +220,149 @@ def _resolve_download_bytes(session_id: str, filename: str, mode: str) -> Tuple[
     return 200, target.read_bytes(), ctype
 
 
-class handler(BaseHTTPRequestHandler):
-    """Vercel Python Serverless Function HTTP entrypoint."""
+def _try_serve_static(path: str) -> Optional[Tuple[int, bytes, str]]:
+    rel = path.lstrip("/") or "index.html"
+    if ".." in rel:
+        return None
+    for folder in ("public", "web"):
+        base = (ROOT / folder).resolve()
+        target = (base / rel).resolve()
+        if str(target).startswith(str(base)) and target.exists() and target.is_file():
+            ctype, _ = mimetypes.guess_type(str(target))
+            if not ctype:
+                ctype = "application/octet-stream"
+            elif ctype.startswith("text/") or ctype in ("application/javascript", "application/json"):
+                ctype = f"{ctype}; charset=utf-8"
+            return 200, target.read_bytes(), ctype
+    return None
 
-    def _send_json(self, status: int, data: Dict[str, Any]) -> None:
-        raw = json.dumps(data, ensure_ascii=False).encode("utf-8")
-        self.send_response(status)
-        self.send_header("Content-Type", "application/json; charset=utf-8")
-        self.send_header("Access-Control-Allow-Origin", "*")
-        self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
-        self.send_header("Access-Control-Allow-Headers", "Content-Type")
-        self.send_header("Cache-Control", "no-store")
-        self.send_header("Content-Length", str(len(raw)))
-        self.end_headers()
-        self.wfile.write(raw)
 
-    def _send_bytes(self, status: int, raw: bytes, content_type: str, download_name: Optional[str] = None) -> None:
-        self.send_response(status)
-        self.send_header("Content-Type", content_type)
-        self.send_header("Access-Control-Allow-Origin", "*")
-        if download_name:
-            self.send_header("Content-Disposition", f'attachment; filename="{download_name}"')
-        self.send_header("Content-Length", str(len(raw)))
-        self.end_headers()
-        self.wfile.write(raw)
+STATUS_TEXT = {
+    200: "200 OK",
+    204: "204 No Content",
+    400: "400 Bad Request",
+    404: "404 Not Found",
+    405: "405 Method Not Allowed",
+    500: "500 Internal Server Error",
+}
 
-    def do_OPTIONS(self) -> None:
-        self.send_response(204)
-        self.send_header("Access-Control-Allow-Origin", "*")
-        self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
-        self.send_header("Access-Control-Allow-Headers", "Content-Type")
-        self.end_headers()
 
-    def do_GET(self) -> None:
-        parsed = urllib.parse.urlparse(self.path)
-        route = parsed.path.rstrip("/")
-        qs = urllib.parse.parse_qs(parsed.query)
+def _respond(
+    start_response: Callable,
+    status: int,
+    body: bytes,
+    content_type: str,
+    extra_headers: Optional[List[Tuple[str, str]]] = None,
+) -> Iterable[bytes]:
+    headers = [
+        ("Content-Type", content_type),
+        ("Access-Control-Allow-Origin", "*"),
+        ("Access-Control-Allow-Methods", "GET, POST, OPTIONS"),
+        ("Access-Control-Allow-Headers", "Content-Type"),
+        ("Content-Length", str(len(body))),
+    ]
+    if extra_headers:
+        headers.extend(extra_headers)
+    start_response(STATUS_TEXT.get(status, f"{status} Error"), headers)
+    return [body]
 
-        if route.endswith("/health") or route == "/api" or route == "/api/index":
-            self._send_json(
-                200,
-                {
-                    "status": "ok",
-                    "service": "DA301 De 01 — Minh Quang Margin Diagnosis AI Agent",
-                    "runtime": f"Python {sys.version.split()[0]} (100% stdlib)",
-                    "dataset_ready": (DATA_DIR / "source_A.csv").exists() and (DATA_DIR / "source_B.csv").exists(),
-                },
-            )
-            return
 
-        if route.endswith("/audit"):
-            status, data = _handle_audit()
-            self._send_json(status, data)
-            return
+def _respond_json(start_response: Callable, status: int, data: Dict[str, Any]) -> Iterable[bytes]:
+    raw = json.dumps(data, ensure_ascii=False).encode("utf-8")
+    return _respond(
+        start_response,
+        status,
+        raw,
+        "application/json; charset=utf-8",
+        extra_headers=[("Cache-Control", "no-store")],
+    )
 
-        if route.endswith("/download"):
-            session_id = (qs.get("session") or [""])[0]
-            filename = (qs.get("file") or ["summary_report.txt"])[0]
-            mode = (qs.get("mode") or ["default"])[0]
-            status, raw, ctype = _resolve_download_bytes(session_id, filename, mode)
-            self._send_bytes(status, raw, ctype, download_name=Path(filename).name if status == 200 else None)
-            return
 
-        self._send_json(404, {"error": "NotFound", "path": route})
+def app(environ: Dict[str, Any], start_response: Callable) -> Iterable[bytes]:
+    """PEP-3333 WSGI application entrypoint for Vercel Python Runtime & Local Dev."""
+    try:
+        method = (environ.get("REQUEST_METHOD") or "GET").upper()
+        path = environ.get("PATH_INFO") or "/"
+        query_str = environ.get("QUERY_STRING") or ""
+        qs = urllib.parse.parse_qs(query_str)
+        route = path.rstrip("/") or "/"
 
-    def do_POST(self) -> None:
-        parsed = urllib.parse.urlparse(self.path)
-        route = parsed.path.rstrip("/")
-        length = int(self.headers.get("Content-Length", "0") or "0")
-        raw_body = self.rfile.read(length) if length > 0 else b"{}"
-        try:
-            body = json.loads(raw_body.decode("utf-8")) if raw_body else {}
-        except json.JSONDecodeError:
-            self._send_json(400, {"error": "InvalidJSON", "message": "Request body phải là JSON hợp lệ."})
-            return
+        if method == "OPTIONS":
+            return _respond(start_response, 204, b"", "text/plain; charset=utf-8")
 
-        if route.endswith("/run"):
-            status, data = _handle_run(body)
-            self._send_json(status, data)
-            return
+        # Non-API paths: serve frontend static assets (index.html, app.js, styles.css)
+        if not route.startswith("/api"):
+            static_res = _try_serve_static(route)
+            if static_res is not None:
+                st, raw, ctype = static_res
+                return _respond(start_response, st, raw, ctype)
+            return _respond_json(start_response, 404, {"error": "NotFound", "path": route})
 
-        if route.endswith("/replay"):
-            status, data = _handle_replay()
-            self._send_json(status, data)
-            return
+        if method == "GET":
+            if route in ("/api", "/api/index", "/api/health") or route.endswith("/health"):
+                return _respond_json(
+                    start_response,
+                    200,
+                    {
+                        "status": "ok",
+                        "service": "DA301 De 01 — Minh Quang Margin Diagnosis AI Agent",
+                        "runtime": f"Python {sys.version.split()[0]} WSGI (100% stdlib)",
+                        "dataset_ready": (DATA_DIR / "source_A.csv").exists() and (DATA_DIR / "source_B.csv").exists(),
+                    },
+                )
 
-        if route.endswith("/failsafe"):
-            status, data = _handle_failsafe()
-            self._send_json(status, data)
-            return
+            if route.endswith("/audit"):
+                st, data = _handle_audit()
+                return _respond_json(start_response, st, data)
 
-        self._send_json(404, {"error": "NotFound", "path": route})
+            if route.endswith("/download"):
+                session_id = (qs.get("session") or [""])[0]
+                filename = (qs.get("file") or ["summary_report.txt"])[0]
+                mode = (qs.get("mode") or ["default"])[0]
+                st, raw, ctype = _resolve_download_bytes(session_id, filename, mode)
+                extra = [("Content-Disposition", f'attachment; filename="{Path(filename).name}"')] if st == 200 else None
+                return _respond(start_response, st, raw, ctype, extra_headers=extra)
+
+            return _respond_json(start_response, 404, {"error": "NotFound", "path": route})
+
+        if method == "POST":
+            try:
+                content_length = int(environ.get("CONTENT_LENGTH") or "0")
+            except ValueError:
+                content_length = 0
+            raw_body = environ["wsgi.input"].read(content_length) if content_length > 0 else b"{}"
+            try:
+                body = json.loads(raw_body.decode("utf-8")) if raw_body else {}
+            except json.JSONDecodeError:
+                return _respond_json(start_response, 400, {"error": "InvalidJSON", "message": "Request body phải là JSON hợp lệ."})
+
+            if route.endswith("/run"):
+                st, data = _handle_run(body)
+                return _respond_json(start_response, st, data)
+
+            if route.endswith("/replay"):
+                st, data = _handle_replay()
+                return _respond_json(start_response, st, data)
+
+            if route.endswith("/failsafe"):
+                st, data = _handle_failsafe()
+                return _respond_json(start_response, st, data)
+
+            return _respond_json(start_response, 404, {"error": "NotFound", "path": route})
+
+        return _respond_json(start_response, 405, {"error": "MethodNotAllowed", "method": method})
+
+    except Exception as exc:
+        return _respond_json(
+            start_response,
+            500,
+            {
+                "error": type(exc).__name__,
+                "message": str(exc),
+                "trace": traceback.format_exc(),
+            },
+        )
+
+
+# Standard WSGI alias
+application = app
