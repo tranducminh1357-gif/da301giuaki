@@ -1,4 +1,4 @@
-"""Phase 1 Verification: End-to-End Local HTTP Tests for Vercel Web AI Agent API."""
+"""Phase 1 Verification: End-to-End Local HTTP Tests for Vercel WSGI Web AI Agent API."""
 
 from __future__ import annotations
 
@@ -9,20 +9,21 @@ import threading
 import urllib.error
 import urllib.request
 import zipfile
-from http.server import ThreadingHTTPServer
 from pathlib import Path
+from wsgiref.simple_server import make_server
 
 import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from scripts.run_local_web import LocalVercelHandler
+from api.index import app
+from scripts.run_local_web import ThreadingWSGIServer
 
 
 @pytest.fixture(scope="module")
 def web_server_url():
-    server = ThreadingHTTPServer(("127.0.0.1", 0), LocalVercelHandler)
+    server = make_server("127.0.0.1", 0, app, server_class=ThreadingWSGIServer)
     port = server.server_address[1]
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
@@ -54,10 +55,24 @@ def test_web_static_and_health(web_server_url):
         assert "btnReplayDemo" in html
         assert "btnFailsafeDemo" in html
 
+    with urllib.request.urlopen(f"{web_server_url}/styles.css", timeout=10) as resp:
+        assert resp.status == 200
+        assert "badge-pass" in resp.read().decode("utf-8")
+
+    with urllib.request.urlopen(f"{web_server_url}/app.js", timeout=10) as resp:
+        assert resp.status == 200
+        assert "/api/run" in resp.read().decode("utf-8")
+
     status, j = _http_json(f"{web_server_url}/api/health")
     assert status == 200
     assert j["status"] == "ok"
     assert j["dataset_ready"] is True
+
+    # Also verify exact Vercel rewrite format `/api/index.py?route=<subroute>`
+    status2, j2 = _http_json(f"{web_server_url}/api/index.py?route=health")
+    assert status2 == 200
+    assert j2["status"] == "ok"
+    assert j2["dataset_ready"] is True
 
 
 def test_web_api_run_default_0_vnd_match(web_server_url):
@@ -93,7 +108,6 @@ def test_web_api_run_default_0_vnd_match(web_server_url):
     for dim_obj in dg["dimensions"].values():
         assert dim_obj["reconciliation_diff_vnd"] == 0
 
-    # Verify session downloads (CSV + ZIP)
     sid = data["session_id"]
     with urllib.request.urlopen(f"{web_server_url}/api/download?session={sid}&file=kpi_q3_vs_q4.csv&mode=default", timeout=15) as r_csv:
         assert r_csv.status == 200

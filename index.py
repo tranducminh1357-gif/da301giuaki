@@ -285,7 +285,13 @@ def app(environ: Dict[str, Any], start_response: Callable) -> Iterable[bytes]:
         path = environ.get("PATH_INFO") or "/"
         query_str = environ.get("QUERY_STRING") or ""
         qs = urllib.parse.parse_qs(query_str)
-        route = path.rstrip("/") or "/"
+
+        # Support Vercel rewrite `/api/(.*) -> /api/index.py?route=$1` as well as direct `/api/<route>`
+        q_route = (qs.get("route") or [""])[0].strip("/")
+        if q_route:
+            route = f"/api/{q_route}"
+        else:
+            route = path.rstrip("/") or "/"
 
         if method == "OPTIONS":
             return _respond(start_response, 204, b"", "text/plain; charset=utf-8")
