@@ -21,21 +21,36 @@ from pathlib import Path
 from typing import Any, Callable, Dict, Iterable, List, Optional, Tuple
 
 
-def _find_project_root() -> Path:
-    candidates = [
-        Path(__file__).resolve().parent.parent,
-        Path.cwd(),
-        Path("/var/task"),
-    ]
-    for c in candidates:
-        if (c / "skills").is_dir() and (c / "Du_lieu" / "De_01").is_dir():
-            return c
-    return Path(__file__).resolve().parent.parent
+def _search_roots() -> List[Path]:
+    here = Path(__file__).resolve().parent
+    raw = [here, here.parent, Path.cwd(), Path("/var/task")]
+    uniq: List[Path] = []
+    for p in raw:
+        try:
+            rp = p.resolve()
+        except Exception:
+            rp = p
+        if rp not in uniq:
+            uniq.append(rp)
+    return uniq
 
 
-ROOT = _find_project_root()
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
+def _find_dir_containing(rel_check: str) -> Path:
+    for base in _search_roots():
+        if (base / rel_check).exists():
+            return base
+    return Path(__file__).resolve().parent
+
+
+SKILLS_ROOT = _find_dir_containing("skills/orchestrator.py")
+DATA_ROOT = _find_dir_containing("Du_lieu/De_01/source_A.csv")
+AUDIT_ROOT = _find_dir_containing("outputs/task5/test_evidence.json")
+STATIC_ROOT = _find_dir_containing("public/index.html")
+ROOT = SKILLS_ROOT
+
+for _p in (SKILLS_ROOT, DATA_ROOT, Path(__file__).resolve().parent):
+    if str(_p) not in sys.path:
+        sys.path.insert(0, str(_p))
 
 # Top-level safe import hints so Vercel Python AST bundler always traces `skills/`
 try:
@@ -47,7 +62,7 @@ try:
 except Exception:
     pass
 
-DATA_DIR = ROOT / "Du_lieu" / "De_01"
+DATA_DIR = DATA_ROOT / "Du_lieu" / "De_01"
 TMP_SESSIONS_ROOT = Path(tempfile.gettempdir()) / "da301_sessions"
 
 # Warm-container cache for immutable reference tables
@@ -174,8 +189,8 @@ def _handle_failsafe() -> Tuple[int, Dict[str, Any]]:
 
 
 def _handle_audit() -> Tuple[int, Dict[str, Any]]:
-    ev_path = ROOT / "outputs" / "task5" / "test_evidence.json"
-    log_path = ROOT / "outputs" / "audit_bugfix_log.md"
+    ev_path = AUDIT_ROOT / "outputs" / "task5" / "test_evidence.json"
+    log_path = AUDIT_ROOT / "outputs" / "audit_bugfix_log.md"
     evidence = json.loads(ev_path.read_text(encoding="utf-8")) if ev_path.exists() else {}
     log_md = log_path.read_text(encoding="utf-8") if log_path.exists() else ""
     return 200, {"evidence": evidence, "audit_bugfix_log_md": log_md}
@@ -234,16 +249,17 @@ def _try_serve_static(path: str) -> Optional[Tuple[int, bytes, str]]:
     rel = path.lstrip("/") or "index.html"
     if ".." in rel:
         return None
-    for folder in ("public", "web"):
-        base = (ROOT / folder).resolve()
-        target = (base / rel).resolve()
-        if str(target).startswith(str(base)) and target.exists() and target.is_file():
-            ctype, _ = mimetypes.guess_type(str(target))
-            if not ctype:
-                ctype = "application/octet-stream"
-            elif ctype.startswith("text/") or ctype in ("application/javascript", "application/json"):
-                ctype = f"{ctype}; charset=utf-8"
-            return 200, target.read_bytes(), ctype
+    for root_cand in _search_roots():
+        for folder in ("public", "web"):
+            base = (root_cand / folder).resolve()
+            target = (base / rel).resolve()
+            if str(target).startswith(str(base)) and target.exists() and target.is_file():
+                ctype, _ = mimetypes.guess_type(str(target))
+                if not ctype:
+                    ctype = "application/octet-stream"
+                elif ctype.startswith("text/") or ctype in ("application/javascript", "application/json"):
+                    ctype = f"{ctype}; charset=utf-8"
+                return 200, target.read_bytes(), ctype
     return None
 
 
@@ -316,7 +332,8 @@ def app(environ: Dict[str, Any], start_response: Callable) -> Iterable[bytes]:
 
         if method == "GET":
             if route in ("/api", "/api/index", "/api/health") or route.endswith("/health"):
-                root_dirs = sorted(p.name for p in ROOT.iterdir()) if ROOT.exists() else []
+                here_dir = Path(__file__).resolve().parent
+                here_entries = sorted(p.name for p in here_dir.iterdir()) if here_dir.exists() else []
                 return _respond_json(
                     start_response,
                     200,
@@ -325,8 +342,9 @@ def app(environ: Dict[str, Any], start_response: Callable) -> Iterable[bytes]:
                         "service": "DA301 De 01 — Minh Quang Margin Diagnosis AI Agent",
                         "runtime": f"Python {sys.version.split()[0]} WSGI (100% stdlib)",
                         "dataset_ready": (DATA_DIR / "source_A.csv").exists() and (DATA_DIR / "source_B.csv").exists(),
-                        "skills_ready": (ROOT / "skills" / "orchestrator.py").exists(),
-                        "root_entries": root_dirs,
+                        "skills_ready": (SKILLS_ROOT / "skills" / "orchestrator.py").exists(),
+                        "here": str(here_dir),
+                        "here_entries": here_entries,
                     },
                 )
 

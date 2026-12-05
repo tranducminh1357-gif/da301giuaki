@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
-    "api/index.py": {
+    "api/**/*.py": {
       "maxDuration": 30,
       "includeFiles": "{Du_lieu/De_01/**,skills/**,outputs/task5/**,outputs/audit_bugfix_log.md}",
       "excludeFiles": "{outputs/task2/**,outputs/task3/**,outputs/task4/**,tests/**,docs/**,scripts/**}"
