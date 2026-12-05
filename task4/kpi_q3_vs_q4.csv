@@ -1,0 +1,10 @@
+﻿kpi_key,kpi_name,unit,q3_2025,q4_2025,delta,delta_unit,qoq_pct,formula,level,zero_denom_rule
+revenue,Tổng doanh thu (Revenue),VNĐ,131236421475,106916631825,-24319789650.0,VNĐ,-18.53,SUM(r) trên COMPLETED,Quý / Tháng–Đơn vị,Trả về NA khi mẫu số = 0 hoặc thiếu chỉ tiêu
+cogs,Tổng giá vốn (COGS),VNĐ,110123442000,95060151000,-15063291000.0,VNĐ,-13.68,SUM(c) trên COMPLETED,Quý / Tháng–Đơn vị,Trả về NA khi mẫu số = 0 hoặc thiếu chỉ tiêu
+gross_profit,Tổng lợi nhuận gộp (Gross Profit),VNĐ,21112979475,11856480825,-9256498650.0,VNĐ,-43.84,SUM(g) = SUM(r - c),Quý / Tháng–Đơn vị,Trả về NA khi mẫu số = 0 hoặc thiếu chỉ tiêu
+gross_margin_pct,Biên lợi nhuận gộp (Gross Margin),%,16.0877,11.0895,-4.9982,điểm %,-31.07,SUM(g) / SUM(r) × 100%,Tổng hợp (ratio of sums),Trả về NA khi mẫu số = 0 hoặc thiếu chỉ tiêu
+avg_completed_order_value,Giá trị giao dịch hoàn tất bình quân (AOV),VNĐ/đơn,12788581.32,11154578.18,-1634003.14,VNĐ/đơn,-12.78,SUM(r) / COUNT(COMPLETED),Giao dịch COMPLETED,Trả về NA khi mẫu số = 0 hoặc thiếu chỉ tiêu
+revenue_target,Chỉ tiêu doanh thu (Target),VNĐ,134982210526,109618561785,-25363648741.0,VNĐ,-18.79,"SUM(revenue_target) theo (month, store_id)",Tháng–Đơn vị,Trả về NA khi mẫu số = 0 hoặc thiếu chỉ tiêu
+target_attainment_pct,Tỷ lệ hoàn thành chỉ tiêu,%,97.225,97.5352,0.3102,điểm %,0.32,SUM(r) / SUM(revenue_target) × 100%,Tháng–Đơn vị (ratio of sums),Trả về NA khi mẫu số = 0 hoặc thiếu chỉ tiêu
+support_contact_rate_pct,Tỷ lệ liên hệ bảo hành (KPI Mục 5),%,75.1316,75.7016,0.57,điểm %,0.76,COUNT(COMPLETED có ≥1 SUPPORT) / COUNT(COMPLETED) × 100%,Giao dịch COMPLETED,Trả về NA khi mẫu số = 0 hoặc thiếu chỉ tiêu
+weighted_discount_pct,Chiết khấu gia quyền,%,6.7335,10.1381,3.4046,điểm %,50.56,SUM(gross_list - r) / SUM(gross_list) × 100%,Tổng hợp (ratio of sums),Trả về NA khi mẫu số = 0 hoặc thiếu chỉ tiêu

@@ -1,0 +1,7770 @@
+{
+  "descriptive_stats": {
+    "scope": "COMPLETED transactions",
+    "unit": "VNĐ",
+    "std_convention": "sample (ddof=1)",
+    "n_completed": 39745,
+    "mean": 12314638.59,
+    "median": 10643325.0,
+    "std_ddof1": 18939476.13,
+    "min": 1686250.0,
+    "p25": 5795000.0,
+    "p75": 16102500.0,
+    "iqr": 10307500.0,
+    "max": 887550000.0,
+    "mean_minus_median": 1671313.59
+  },
+  "revenue_histogram": {
+    "labels": [
+      "0-2.5M",
+      "2.5-5M",
+      "5-7.5M",
+      "7.5-10M",
+      "10-12.5M",
+      "12.5-15M",
+      "15-17.5M",
+      "17.5-20M",
+      "20-25M",
+      "25-30M",
+      "30-40M",
+      ">40M (Outlier)"
+    ],
+    "counts": [
+      905,
+      6632,
+      5450,
+      5286,
+      5613,
+      4215,
+      3850,
+      2519,
+      3545,
+      1519,
+      134,
+      77
+    ],
+    "mean": 12314638.59,
+    "median": 10643325.0
+  },
+  "monthly_trend": [
+    {
+      "month": "2025-01",
+      "total_rows": 3853,
+      "completed_count": 3414,
+      "revenue": 43351073175,
+      "cogs": 36228153000,
+      "gross_profit": 7122920175,
+      "gross_margin_pct": 16.4308,
+      "weighted_discount_pct": 6.6784
+    },
+    {
+      "month": "2025-02",
+      "total_rows": 3320,
+      "completed_count": 2946,
+      "revenue": 37164951100,
+      "cogs": 31155852000,
+      "gross_profit": 6009099100,
+      "gross_margin_pct": 16.1687,
+      "weighted_discount_pct": 6.977
+    },
+    {
+      "month": "2025-03",
+      "total_rows": 3878,
+      "completed_count": 3439,
+      "revenue": 43464582100,
+      "cogs": 36422763000,
+      "gross_profit": 7041819100,
+      "gross_margin_pct": 16.2013,
+      "weighted_discount_pct": 6.762
+    },
+    {
+      "month": "2025-04",
+      "total_rows": 3922,
+      "completed_count": 3487,
+      "revenue": 44077012850,
+      "cogs": 36832770000,
+      "gross_profit": 7244242850,
+      "gross_margin_pct": 16.4354,
+      "weighted_discount_pct": 6.727
+    },
+    {
+      "month": "2025-05",
+      "total_rows": 3715,
+      "completed_count": 3270,
+      "revenue": 40582420100,
+      "cogs": 33953166000,
+      "gross_profit": 6629254100,
+      "gross_margin_pct": 16.3353,
+      "weighted_discount_pct": 6.9198
+    },
+    {
+      "month": "2025-06",
+      "total_rows": 3721,
+      "completed_count": 3342,
+      "revenue": 42652218175,
+      "cogs": 35662497000,
+      "gross_profit": 6989721175,
+      "gross_margin_pct": 16.3877,
+      "weighted_discount_pct": 6.7604
+    },
+    {
+      "month": "2025-07",
+      "total_rows": 3902,
+      "completed_count": 3483,
+      "revenue": 44921425750,
+      "cogs": 37734177000,
+      "gross_profit": 7187248750,
+      "gross_margin_pct": 15.9996,
+      "weighted_discount_pct": 7.0533
+    },
+    {
+      "month": "2025-08",
+      "total_rows": 3861,
+      "completed_count": 3421,
+      "revenue": 42887970100,
+      "cogs": 35934951000,
+      "gross_profit": 6953019100,
+      "gross_margin_pct": 16.212,
+      "weighted_discount_pct": 6.9323
+    },
+    {
+      "month": "2025-09",
+      "total_rows": 3787,
+      "completed_count": 3358,
+      "revenue": 43427025625,
+      "cogs": 36454314000,
+      "gross_profit": 6972711625,
+      "gross_margin_pct": 16.0562,
+      "weighted_discount_pct": 7.0085
+    },
+    {
+      "month": "2025-10",
+      "total_rows": 3756,
+      "completed_count": 3217,
+      "revenue": 35277594175,
+      "cogs": 31356724000,
+      "gross_profit": 3920870175,
+      "gross_margin_pct": 11.1143,
+      "weighted_discount_pct": 10.8747
+    },
+    {
+      "month": "2025-11",
+      "total_rows": 3616,
+      "completed_count": 3098,
+      "revenue": 33609084500,
+      "cogs": 29953838000,
+      "gross_profit": 3655246500,
+      "gross_margin_pct": 10.8758,
+      "weighted_discount_pct": 11.2771
+    },
+    {
+      "month": "2025-12",
+      "total_rows": 3789,
+      "completed_count": 3270,
+      "revenue": 38029953150,
+      "cogs": 33749589000,
+      "gross_profit": 4280364150,
+      "gross_margin_pct": 11.2552,
+      "weighted_discount_pct": 10.5607
+    }
+  ],
+  "by_category": [
+    {
+      "category": "ACCESSORY",
+      "completed_count": 10013,
+      "revenue": 125765801925,
+      "cogs": 106856510000,
+      "gross_profit": 18909291925,
+      "gross_margin_pct": 15.0353,
+      "weighted_discount_pct": 7.8109
+    },
+    {
+      "category": "LAPTOP",
+      "completed_count": 9855,
+      "revenue": 124283014300,
+      "cogs": 105643113000,
+      "gross_profit": 18639901300,
+      "gross_margin_pct": 14.9979,
+      "weighted_discount_pct": 7.882
+    },
+    {
+      "category": "HOME_DEVICE",
+      "completed_count": 9809,
+      "revenue": 123075185900,
+      "cogs": 104606139000,
+      "gross_profit": 18469046900,
+      "gross_margin_pct": 15.0063,
+      "weighted_discount_pct": 7.8112
+    },
+    {
+      "category": "PHONE",
+      "completed_count": 10068,
+      "revenue": 116321308675,
+      "cogs": 98333032000,
+      "gross_profit": 17988276675,
+      "gross_margin_pct": 15.4643,
+      "weighted_discount_pct": 7.5912
+    }
+  ],
+  "by_channel": [
+    {
+      "channel": "WEB",
+      "completed_count": 13600,
+      "revenue": 167648400400,
+      "cogs": 140707767000,
+      "gross_profit": 26940633400,
+      "gross_margin_pct": 16.0697,
+      "weighted_discount_pct": 6.6874
+    },
+    {
+      "channel": "STORE",
+      "completed_count": 13299,
+      "revenue": 166138338375,
+      "cogs": 139595668000,
+      "gross_profit": 26542670375,
+      "gross_margin_pct": 15.9762,
+      "weighted_discount_pct": 6.8826
+    },
+    {
+      "channel": "MARKETPLACE",
+      "completed_count": 12846,
+      "revenue": 155658572025,
+      "cogs": 135135359000,
+      "gross_profit": 20523213025,
+      "gross_margin_pct": 13.1848,
+      "weighted_discount_pct": 9.8351
+    }
+  ],
+  "correlation": {
+    "x_variable": "discount_rate",
+    "y_variable": "gross_margin",
+    "n_pairs": 39745,
+    "selected_method": "Spearman",
+    "selection_rationale": "discount_rate phân bố rời rạc theo các bậc khuyến mại và quan hệ g/r = 1 - c/(p*(1-d)) là đơn điệu phi tuyến, đồng thời gross_margin có đuôi lệch khi chiết khấu sâu; Spearman đo quan hệ đơn điệu bền vững hơn Pearson.",
+    "spearman_rho": -0.8724,
+    "pearson_r": -0.8821,
+    "direction": "Nghịch biến rất mạnh",
+    "limitation": "Hệ số tương quan chỉ phản ánh mức độ liên hệ đơn điệu theo từng giao dịch, không chứng minh quan hệ nhân quả độc lập với biến động giá vốn (unit_cost) và cơ cấu sản phẩm.",
+    "discount_margin_curve": [
+      {
+        "bucket": "0%",
+        "count": 6169,
+        "avg_gross_margin_pct": 21.64
+      },
+      {
+        "bucket": "0-5%",
+        "count": 12227,
+        "avg_gross_margin_pct": 18.39
+      },
+      {
+        "bucket": "5-10%",
+        "count": 12324,
+        "avg_gross_margin_pct": 13.96
+      },
+      {
+        "bucket": "10-15%",
+        "count": 6608,
+        "avg_gross_margin_pct": 7.85
+      },
+      {
+        "bucket": "15-20%",
+        "count": 940,
+        "avg_gross_margin_pct": 3.28
+      },
+      {
+        "bucket": ">20%",
+        "count": 1477,
+        "avg_gross_margin_pct": -6.21
+      }
+    ]
+  },
+  "scatter_sample": [
+    {
+      "x": 29.0,
+      "y": -21.57,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.89,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 22.0,
+      "y": 4.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 6.18,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 14.0,
+      "y": 9.3,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 14.0,
+      "y": 13.62,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 29.0,
+      "y": -15.64,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 13.68,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 3.53,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 29.0,
+      "y": -9.99,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 19.0,
+      "y": -1.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 17.0,
+      "y": 10.5,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 13.68,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 24.0,
+      "y": 2.26,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 17.0,
+      "y": 1.08,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 24.0,
+      "y": 2.26,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 29.0,
+      "y": -15.64,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.12,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 22.0,
+      "y": 4.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 29.0,
+      "y": -15.64,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 19.0,
+      "y": 3.7,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 18.0,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 24.0,
+      "y": -7.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 22.0,
+      "y": 4.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 24.0,
+      "y": 2.26,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 29.0,
+      "y": -4.63,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 19.0,
+      "y": 8.29,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 17.0,
+      "y": 10.5,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 29.0,
+      "y": -9.86,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.68,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 19.0,
+      "y": -6.56,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 24.0,
+      "y": -2.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.11,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 19.0,
+      "y": 3.7,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 29.0,
+      "y": -15.64,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 9.14,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 10.87,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 19.0,
+      "y": -1.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 18.0,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 17.0,
+      "y": 5.91,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 18.0,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 18.0,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 3.53,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 14.0,
+      "y": 9.3,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.46,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 14.0,
+      "y": 4.65,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.49,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 19.0,
+      "y": 8.29,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 29.0,
+      "y": -15.49,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 19.0,
+      "y": 3.7,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.89,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.68,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.68,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 6.18,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.46,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 14.0,
+      "y": 4.53,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 13.68,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 19.0,
+      "y": 3.7,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": -1.55,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 24.0,
+      "y": -7.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.89,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 15.46,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.49,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.79,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 14.0,
+      "y": 9.3,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.89,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 17.0,
+      "y": 6.02,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 22.0,
+      "y": -0.12,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.12,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.11,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 29.0,
+      "y": -15.49,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 29.0,
+      "y": -4.63,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 3.53,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 29.0,
+      "y": -15.49,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 13.68,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.46,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 17.0,
+      "y": 6.02,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 17.0,
+      "y": 6.02,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 6.18,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.46,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 19.0,
+      "y": 8.29,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 19.0,
+      "y": 3.7,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 13.68,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 13.68,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 13.68,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 19.0,
+      "y": 8.29,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 6.18,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 24.0,
+      "y": 2.26,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 19.0,
+      "y": -1.23,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 24.0,
+      "y": -2.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 29.0,
+      "y": -15.49,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 13.68,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": -1.55,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 17.0,
+      "y": -3.99,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 21.9,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 22.0,
+      "y": -5.26,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 17.0,
+      "y": 10.5,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.46,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 14.0,
+      "y": 9.3,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.79,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 14.0,
+      "y": 9.19,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 14.0,
+      "y": 9.3,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 17.0,
+      "y": 10.5,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 14.0,
+      "y": 13.62,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.49,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 17.0,
+      "y": 1.2,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 14.0,
+      "y": 9.3,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 24.0,
+      "y": -8.03,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 9.14,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 29.0,
+      "y": -21.57,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 18.0,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 17.0,
+      "y": 1.2,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 4.09,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.89,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.49,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 6.18,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 22.0,
+      "y": 0.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 29.0,
+      "y": -4.63,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 14.0,
+      "y": 4.53,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": -1.55,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 17.0,
+      "y": 6.02,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.89,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.89,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.89,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 14.0,
+      "y": 9.3,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 25.71,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 23.42,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 18.0,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 17.0,
+      "y": 5.91,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 14.0,
+      "y": 9.19,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 14.0,
+      "y": 9.3,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 29.0,
+      "y": -15.64,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 3.41,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": -1.55,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 21.8,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 19.25,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.79,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 15.0,
+      "y": 12.61,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 3.0,
+      "y": 15.36,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 8.77,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 10.76,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 17.0,
+      "y": 1.08,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 8.0,
+      "y": 10.87,
+      "channel": "STORE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 13.33,
+      "channel": "STORE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 0.0,
+      "y": 22.0,
+      "channel": "STORE",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 3.0,
+      "y": 19.59,
+      "channel": "WEB",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "WEB",
+      "quarter": "2025-Q2"
+    },
+    {
+      "x": 8.0,
+      "y": 15.22,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 5.0,
+      "y": 13.57,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "STORE",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 24.0,
+      "y": -2.63,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q4"
+    },
+    {
+      "x": 10.0,
+      "y": 17.46,
+      "channel": "MARKETPLACE",
+      "quarter": "2025-Q1"
+    },
+    {
+      "x": 5.0,
+      "y": 17.89,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    },
+    {
+      "x": 15.0,
+      "y": 8.24,
+      "channel": "WEB",
+      "quarter": "2025-Q3"
+    }
+  ],
+  "outliers_count": 108,
+  "top_outliers": [
+    {
+      "record_id": "D01-008336",
+      "record_date": "2025-06-17",
+      "store_id": "U019",
+      "region": "TRUNG",
+      "product_id": "P089",
+      "category": "PHONE",
+      "channel": "WEB",
+      "quantity": 150,
+      "unit_price": 6100000,
+      "discount_rate": 0.03,
+      "revenue": 887550000,
+      "gross_profit": 173850000,
+      "gross_margin_pct": 19.59,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-011462",
+      "record_date": "2025-03-03",
+      "store_id": "U003",
+      "region": "BAC",
+      "product_id": "P116",
+      "category": "HOME_DEVICE",
+      "channel": "MARKETPLACE",
+      "quantity": 150,
+      "unit_price": 5795000,
+      "discount_rate": 0.05,
+      "revenue": 825787500,
+      "gross_profit": 112087500,
+      "gross_margin_pct": 13.57,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-023445",
+      "record_date": "2025-01-28",
+      "store_id": "U021",
+      "region": "BAC",
+      "product_id": "P034",
+      "category": "LAPTOP",
+      "channel": "STORE",
+      "quantity": 150,
+      "unit_price": 5650000,
+      "discount_rate": 0.08,
+      "revenue": 779700000,
+      "gross_profit": 118650000,
+      "gross_margin_pct": 15.22,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-028655",
+      "record_date": "2025-06-20",
+      "store_id": "U024",
+      "region": "BAC",
+      "product_id": "P043",
+      "category": "ACCESSORY",
+      "channel": "STORE",
+      "quantity": 150,
+      "unit_price": 5650000,
+      "discount_rate": 0.08,
+      "revenue": 779700000,
+      "gross_profit": 118650000,
+      "gross_margin_pct": 15.22,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-043243",
+      "record_date": "2025-12-29",
+      "store_id": "U020",
+      "region": "NAM",
+      "product_id": "P006",
+      "category": "LAPTOP",
+      "channel": "WEB",
+      "quantity": 150,
+      "unit_price": 5200000,
+      "discount_rate": 0.05,
+      "revenue": 741000000,
+      "gross_profit": 101400000,
+      "gross_margin_pct": 13.68,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-032823",
+      "record_date": "2025-05-30",
+      "store_id": "U018",
+      "region": "BAC",
+      "product_id": "P105",
+      "category": "PHONE",
+      "channel": "STORE",
+      "quantity": 150,
+      "unit_price": 5460000,
+      "discount_rate": 0.1,
+      "revenue": 737100000,
+      "gross_profit": 128700000,
+      "gross_margin_pct": 17.46,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-016151",
+      "record_date": "2025-04-08",
+      "store_id": "U013",
+      "region": "TRUNG",
+      "product_id": "P078",
+      "category": "LAPTOP",
+      "channel": "WEB",
+      "quantity": 150,
+      "unit_price": 4940000,
+      "discount_rate": 0.03,
+      "revenue": 718770000,
+      "gross_profit": 110370000,
+      "gross_margin_pct": 15.36,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-026050",
+      "record_date": "2025-07-25",
+      "store_id": "U020",
+      "region": "NAM",
+      "product_id": "P113",
+      "category": "PHONE",
+      "channel": "WEB",
+      "quantity": 150,
+      "unit_price": 4750000,
+      "discount_rate": 0.03,
+      "revenue": 691125000,
+      "gross_profit": 135375000,
+      "gross_margin_pct": 19.59,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-020840",
+      "record_date": "2025-09-23",
+      "store_id": "U022",
+      "region": "TRUNG",
+      "product_id": "P095",
+      "category": "ACCESSORY",
+      "channel": "WEB",
+      "quantity": 150,
+      "unit_price": 4512500,
+      "discount_rate": 0.08,
+      "revenue": 622725000,
+      "gross_profit": 66975000,
+      "gross_margin_pct": 10.76,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-044285",
+      "record_date": "2025-03-25",
+      "store_id": "U012",
+      "region": "BAC",
+      "product_id": "P094",
+      "category": "LAPTOP",
+      "channel": "MARKETPLACE",
+      "quantity": 150,
+      "unit_price": 4300000,
+      "discount_rate": 0.05,
+      "revenue": 612750000,
+      "gross_profit": 109650000,
+      "gross_margin_pct": 17.89,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-006252",
+      "record_date": "2025-07-02",
+      "store_id": "U013",
+      "region": "TRUNG",
+      "product_id": "P005",
+      "category": "PHONE",
+      "channel": "STORE",
+      "quantity": 150,
+      "unit_price": 4750000,
+      "discount_rate": 0.15,
+      "revenue": 605625000,
+      "gross_profit": 49875000,
+      "gross_margin_pct": 8.24,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-005731",
+      "record_date": "2025-06-01",
+      "store_id": "U024",
+      "region": "BAC",
+      "product_id": "P015",
+      "category": "ACCESSORY",
+      "channel": "MARKETPLACE",
+      "quantity": 120,
+      "unit_price": 5200000,
+      "discount_rate": 0.03,
+      "revenue": 605280000,
+      "gross_profit": 118560000,
+      "gross_margin_pct": 19.59,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-047411",
+      "record_date": "2025-10-22",
+      "store_id": "U013",
+      "region": "TRUNG",
+      "product_id": "P102",
+      "category": "LAPTOP",
+      "channel": "WEB",
+      "quantity": 150,
+      "unit_price": 3850000,
+      "discount_rate": 0.03,
+      "revenue": 560175000,
+      "gross_profit": 109725000,
+      "gross_margin_pct": 19.59,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-013025",
+      "record_date": "2025-06-19",
+      "store_id": "U019",
+      "region": "TRUNG",
+      "product_id": "P059",
+      "category": "ACCESSORY",
+      "channel": "STORE",
+      "quantity": 120,
+      "unit_price": 4987500,
+      "discount_rate": 0.08,
+      "revenue": 550620000,
+      "gross_profit": 106020000,
+      "gross_margin_pct": 19.25,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    },
+    {
+      "record_id": "D01-004168",
+      "record_date": "2025-01-15",
+      "store_id": "U009",
+      "region": "BAC",
+      "product_id": "P084",
+      "category": "HOME_DEVICE",
+      "channel": "MARKETPLACE",
+      "quantity": 150,
+      "unit_price": 3850000,
+      "discount_rate": 0.08,
+      "revenue": 531300000,
+      "gross_profit": 80850000,
+      "gross_margin_pct": 15.22,
+      "explanation": "Giao dịch mua số lượng lớn (B2B/đơn hàng lô hợp lệ), đầy đủ khóa ngoại, đơn giá nằm trong khung niêm yết -> giữ lại theo Quy tắc 4."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "title": "Giả thuyết 1 — Chiết khấu sâu trên kênh MARKETPLACE ăn mòn biên lợi nhuận gộp Q4/2025",
+      "statement": "Việc đẩy mạnh chiết khấu trên kênh trực tuyến (đặc biệt MARKETPLACE trong Q4/2025) làm biên lợi nhuận gộp giảm mạnh và thậm chí âm ở các mức chiết khấu >20%, trở thành động lực chính kéo giảm lợi nhuận gộp toàn công ty.",
+      "test_criteria": "Kiểm chứng mức thay đổi discount_rate gia quyền, biên lợi nhuận gộp và đóng góp ΔGP của từng kênh (STORE, WEB, MARKETPLACE) từ Q3 sang Q4/2025."
+    },
+    {
+      "id": "H2",
+      "title": "Giả thuyết 2 — Sụt giảm cơ cấu nhóm PHONE kết hợp cú sốc giá vốn cục bộ làm trầm trọng suy giảm lợi nhuận gộp Q4/2025",
+      "statement": "Thay đổi cơ cấu doanh thu theo nhóm sản phẩm (sụt giảm tỷ trọng nhóm PHONE) cùng biến động tỷ lệ giá vốn/giá niêm yết tại một số vùng cửa hàng làm giảm đồng thời quy mô doanh thu và biên gộp Q4/2025.",
+      "test_criteria": "Phân rã ΔGP Q3->Q4 theo category và region/store, kiểm tra tỷ trọng doanh thu từng nhóm hàng và tỷ lệ unit_cost/unit_price giữa Q3 và Q4."
+    }
+  ]
+}

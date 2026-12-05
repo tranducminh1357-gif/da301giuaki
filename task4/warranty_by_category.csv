@@ -1,0 +1,5 @@
+﻿category,completed_count,support_completed_count,support_contact_rate_pct,q3_support_rate_pct,q4_support_rate_pct,event_score_mean,records_with_score
+PHONE,10068,7611,75.6,75.89,76.41,3.0128,7611
+ACCESSORY,10013,7558,75.48,76.15,76.07,2.9988,7558
+LAPTOP,9855,7353,74.61,74.24,74.55,3.0131,7353
+HOME_DEVICE,9809,7313,74.55,74.24,75.77,2.9734,7313

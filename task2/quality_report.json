@@ -1,0 +1,347 @@
+{
+  "source_counts": {
+    "source_A.csv": 24000,
+    "source_B.csv": 24480
+  },
+  "raw_rows": 48480,
+  "clean_rows": 45120,
+  "quarantine_rows": 2880,
+  "duplicate_rows": 480,
+  "conflicting_duplicate_ids": 0,
+  "reconciliation_diff": 0,
+  "clean_status_counts": {
+    "COMPLETED": 39745,
+    "RETURNED": 2305,
+    "CANCELLED": 3070
+  },
+  "pre_join_rows": 45120,
+  "post_join_rows": 45120,
+  "pre_join_revenue": 489445310800,
+  "post_join_revenue": 489445310800,
+  "join_revenue_diff": 0,
+  "event_rows_raw": 72202,
+  "events_unique_record_ids": 36016,
+  "events_on_quarantined_excluded": 2156,
+  "outlier_rule": "IQR upper fence on COMPLETED revenue (P75 + 1.5*IQR), retained per Rule 4",
+  "outlier_upper_fence": 31563750.0,
+  "outliers_retained_count": 108,
+  "top_outliers": [
+    {
+      "record_id": "D01-008336",
+      "record_date": "2025-06-17",
+      "store_id": "U019",
+      "region": "TRUNG",
+      "product_id": "P089",
+      "category": "PHONE",
+      "channel": "WEB",
+      "quantity": 150,
+      "unit_price": 6100000,
+      "discount_rate": 0.03,
+      "revenue": 887550000,
+      "gross_profit": 173850000,
+      "gross_margin": 0.195876,
+      "source_file": "source_B.csv",
+      "source_row": 4168
+    },
+    {
+      "record_id": "D01-011462",
+      "record_date": "2025-03-03",
+      "store_id": "U003",
+      "region": "BAC",
+      "product_id": "P116",
+      "category": "HOME_DEVICE",
+      "channel": "MARKETPLACE",
+      "quantity": 150,
+      "unit_price": 5795000,
+      "discount_rate": 0.05,
+      "revenue": 825787500,
+      "gross_profit": 112087500,
+      "gross_margin": 0.135734,
+      "source_file": "source_B.csv",
+      "source_row": 5731
+    },
+    {
+      "record_id": "D01-023445",
+      "record_date": "2025-01-28",
+      "store_id": "U021",
+      "region": "BAC",
+      "product_id": "P034",
+      "category": "LAPTOP",
+      "channel": "STORE",
+      "quantity": 150,
+      "unit_price": 5650000,
+      "discount_rate": 0.08,
+      "revenue": 779700000,
+      "gross_profit": 118650000,
+      "gross_margin": 0.152174,
+      "source_file": "source_A.csv",
+      "source_row": 11723
+    },
+    {
+      "record_id": "D01-028655",
+      "record_date": "2025-06-20",
+      "store_id": "U024",
+      "region": "BAC",
+      "product_id": "P043",
+      "category": "ACCESSORY",
+      "channel": "STORE",
+      "quantity": 150,
+      "unit_price": 5650000,
+      "discount_rate": 0.08,
+      "revenue": 779700000,
+      "gross_profit": 118650000,
+      "gross_margin": 0.152174,
+      "source_file": "source_A.csv",
+      "source_row": 14328
+    },
+    {
+      "record_id": "D01-043243",
+      "record_date": "2025-12-29",
+      "store_id": "U020",
+      "region": "NAM",
+      "product_id": "P006",
+      "category": "LAPTOP",
+      "channel": "WEB",
+      "quantity": 150,
+      "unit_price": 5200000,
+      "discount_rate": 0.05,
+      "revenue": 741000000,
+      "gross_profit": 101400000,
+      "gross_margin": 0.136842,
+      "source_file": "source_A.csv",
+      "source_row": 21622
+    },
+    {
+      "record_id": "D01-032823",
+      "record_date": "2025-05-30",
+      "store_id": "U018",
+      "region": "BAC",
+      "product_id": "P105",
+      "category": "PHONE",
+      "channel": "STORE",
+      "quantity": 150,
+      "unit_price": 5460000,
+      "discount_rate": 0.1,
+      "revenue": 737100000,
+      "gross_profit": 128700000,
+      "gross_margin": 0.174603,
+      "source_file": "source_A.csv",
+      "source_row": 16412
+    },
+    {
+      "record_id": "D01-016151",
+      "record_date": "2025-04-08",
+      "store_id": "U013",
+      "region": "TRUNG",
+      "product_id": "P078",
+      "category": "LAPTOP",
+      "channel": "WEB",
+      "quantity": 150,
+      "unit_price": 4940000,
+      "discount_rate": 0.03,
+      "revenue": 718770000,
+      "gross_profit": 110370000,
+      "gross_margin": 0.153554,
+      "source_file": "source_A.csv",
+      "source_row": 8076
+    },
+    {
+      "record_id": "D01-026050",
+      "record_date": "2025-07-25",
+      "store_id": "U020",
+      "region": "NAM",
+      "product_id": "P113",
+      "category": "PHONE",
+      "channel": "WEB",
+      "quantity": 150,
+      "unit_price": 4750000,
+      "discount_rate": 0.03,
+      "revenue": 691125000,
+      "gross_profit": 135375000,
+      "gross_margin": 0.195876,
+      "source_file": "source_B.csv",
+      "source_row": 13025
+    },
+    {
+      "record_id": "D01-020840",
+      "record_date": "2025-09-23",
+      "store_id": "U022",
+      "region": "TRUNG",
+      "product_id": "P095",
+      "category": "ACCESSORY",
+      "channel": "WEB",
+      "quantity": 150,
+      "unit_price": 4512500,
+      "discount_rate": 0.08,
+      "revenue": 622725000,
+      "gross_profit": 66975000,
+      "gross_margin": 0.107551,
+      "source_file": "source_B.csv",
+      "source_row": 10420
+    },
+    {
+      "record_id": "D01-044285",
+      "record_date": "2025-03-25",
+      "store_id": "U012",
+      "region": "BAC",
+      "product_id": "P094",
+      "category": "LAPTOP",
+      "channel": "MARKETPLACE",
+      "quantity": 150,
+      "unit_price": 4300000,
+      "discount_rate": 0.05,
+      "revenue": 612750000,
+      "gross_profit": 109650000,
+      "gross_margin": 0.178947,
+      "source_file": "source_A.csv",
+      "source_row": 22143
+    },
+    {
+      "record_id": "D01-006252",
+      "record_date": "2025-07-02",
+      "store_id": "U013",
+      "region": "TRUNG",
+      "product_id": "P005",
+      "category": "PHONE",
+      "channel": "STORE",
+      "quantity": 150,
+      "unit_price": 4750000,
+      "discount_rate": 0.15,
+      "revenue": 605625000,
+      "gross_profit": 49875000,
+      "gross_margin": 0.082353,
+      "source_file": "source_B.csv",
+      "source_row": 3126
+    },
+    {
+      "record_id": "D01-005731",
+      "record_date": "2025-06-01",
+      "store_id": "U024",
+      "region": "BAC",
+      "product_id": "P015",
+      "category": "ACCESSORY",
+      "channel": "MARKETPLACE",
+      "quantity": 120,
+      "unit_price": 5200000,
+      "discount_rate": 0.03,
+      "revenue": 605280000,
+      "gross_profit": 118560000,
+      "gross_margin": 0.195876,
+      "source_file": "source_A.csv",
+      "source_row": 2866
+    },
+    {
+      "record_id": "D01-047411",
+      "record_date": "2025-10-22",
+      "store_id": "U013",
+      "region": "TRUNG",
+      "product_id": "P102",
+      "category": "LAPTOP",
+      "channel": "WEB",
+      "quantity": 150,
+      "unit_price": 3850000,
+      "discount_rate": 0.03,
+      "revenue": 560175000,
+      "gross_profit": 109725000,
+      "gross_margin": 0.195876,
+      "source_file": "source_A.csv",
+      "source_row": 23706
+    },
+    {
+      "record_id": "D01-013025",
+      "record_date": "2025-06-19",
+      "store_id": "U019",
+      "region": "TRUNG",
+      "product_id": "P059",
+      "category": "ACCESSORY",
+      "channel": "STORE",
+      "quantity": 120,
+      "unit_price": 4987500,
+      "discount_rate": 0.08,
+      "revenue": 550620000,
+      "gross_profit": 106020000,
+      "gross_margin": 0.192547,
+      "source_file": "source_A.csv",
+      "source_row": 6513
+    },
+    {
+      "record_id": "D01-004168",
+      "record_date": "2025-01-15",
+      "store_id": "U009",
+      "region": "BAC",
+      "product_id": "P084",
+      "category": "HOME_DEVICE",
+      "channel": "MARKETPLACE",
+      "quantity": 150,
+      "unit_price": 3850000,
+      "discount_rate": 0.08,
+      "revenue": 531300000,
+      "gross_profit": 80850000,
+      "gross_margin": 0.152174,
+      "source_file": "source_B.csv",
+      "source_row": 2084
+    }
+  ],
+  "quarantine_reasons": [
+    {
+      "reason": "INVALID_PRODUCT_ID_FK",
+      "count": 480
+    },
+    {
+      "reason": "INVALID_UNIT_PRICE_TYPE",
+      "count": 480
+    },
+    {
+      "reason": "DISCOUNT_RATE_OUT_OF_RANGE",
+      "count": 480
+    },
+    {
+      "reason": "NON_POSITIVE_QUANTITY",
+      "count": 480
+    },
+    {
+      "reason": "INVALID_DATE",
+      "count": 480
+    },
+    {
+      "reason": "MISSING_STORE_ID",
+      "count": 480
+    }
+  ],
+  "quarantine_reason_combos": [
+    {
+      "reason_combo": "INVALID_PRODUCT_ID_FK",
+      "count": 480
+    },
+    {
+      "reason_combo": "INVALID_UNIT_PRICE_TYPE",
+      "count": 480
+    },
+    {
+      "reason_combo": "DISCOUNT_RATE_OUT_OF_RANGE",
+      "count": 480
+    },
+    {
+      "reason_combo": "NON_POSITIVE_QUANTITY",
+      "count": 480
+    },
+    {
+      "reason_combo": "INVALID_DATE",
+      "count": 480
+    },
+    {
+      "reason_combo": "MISSING_STORE_ID",
+      "count": 480
+    }
+  ],
+  "gates": {
+    "gate1_row_reconciliation": {
+      "status": "PASS",
+      "detail": "48,480 raw = 45,120 clean + 2,880 quarantine + 480 duplicates (diff=0)"
+    },
+    "gate2_join_integrity": {
+      "status": "PASS",
+      "detail": "Rows 45,120 -> 45,120; Revenue 489,445,310,800 -> 489,445,310,800 VNĐ (diff=0 VNĐ)"
+    }
+  }
+}

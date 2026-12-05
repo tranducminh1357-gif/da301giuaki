@@ -1,0 +1,4 @@
+# Vercel Serverless Runtime Dependencies
+# 100% Python Standard Library (csv, decimal, math, statistics, json, io, zipfile, http.server)
+# Zero third-party runtime packages -> instant cold start & tiny bundle (< 15 MB vs 250 MB limit).
+# For local PNG chart generation & pytest, see requirements-dev.txt.
