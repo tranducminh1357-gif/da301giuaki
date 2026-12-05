@@ -7,16 +7,28 @@ import time
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
-from skills.data_prep_skill import (
-    SchemaValidationError,
-    load_reference_tables,
-    load_schema_mapping,
-    run_data_prep,
-    write_data_prep_outputs,
-)
-from skills.diagnosis_skill import run_diagnosis, write_diagnosis_outputs
-from skills.eda_skill import run_eda
-from skills.kpi_skill import run_kpi, write_kpi_outputs
+try:
+    from skills.data_prep_skill import (
+        SchemaValidationError,
+        load_reference_tables,
+        load_schema_mapping,
+        run_data_prep,
+        write_data_prep_outputs,
+    )
+    from skills.diagnosis_skill import run_diagnosis, write_diagnosis_outputs
+    from skills.eda_skill import run_eda
+    from skills.kpi_skill import run_kpi, write_kpi_outputs
+except ImportError:
+    from data_prep_skill import (  # type: ignore[no-redef]
+        SchemaValidationError,
+        load_reference_tables,
+        load_schema_mapping,
+        run_data_prep,
+        write_data_prep_outputs,
+    )
+    from diagnosis_skill import run_diagnosis, write_diagnosis_outputs  # type: ignore[no-redef]
+    from eda_skill import run_eda  # type: ignore[no-redef]
+    from kpi_skill import run_kpi, write_kpi_outputs  # type: ignore[no-redef]
 
 
 def run_full_pipeline(

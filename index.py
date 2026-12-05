@@ -35,34 +35,63 @@ def _search_roots() -> List[Path]:
     return uniq
 
 
-def _find_dir_containing(rel_check: str) -> Path:
+def _find_first_existing(rel_paths: Tuple[str, ...]) -> Optional[Path]:
     for base in _search_roots():
-        if (base / rel_check).exists():
-            return base
+        for rel in rel_paths:
+            cand = base / rel
+            if cand.exists():
+                return cand
+    return None
+
+
+def _find_data_dir() -> Path:
+    hit = _find_first_existing(
+        (
+            "Du_lieu/De_01/source_A.csv",
+            "De_01/source_A.csv",
+            "source_A.csv",
+        )
+    )
+    if hit is not None:
+        return hit.parent
+    return Path(__file__).resolve().parent / "Du_lieu" / "De_01"
+
+
+def _find_skills_parent() -> Path:
+    hit = _find_first_existing(("skills/orchestrator.py", "orchestrator.py"))
+    if hit is not None:
+        return hit.parent.parent if hit.parent.name == "skills" else hit.parent
     return Path(__file__).resolve().parent
 
 
-SKILLS_ROOT = _find_dir_containing("skills/orchestrator.py")
-DATA_ROOT = _find_dir_containing("Du_lieu/De_01/source_A.csv")
-AUDIT_ROOT = _find_dir_containing("outputs/task5/test_evidence.json")
-STATIC_ROOT = _find_dir_containing("public/index.html")
+SKILLS_ROOT = _find_skills_parent()
+DATA_DIR = _find_data_dir()
 ROOT = SKILLS_ROOT
 
-for _p in (SKILLS_ROOT, DATA_ROOT, Path(__file__).resolve().parent):
+for _p in (SKILLS_ROOT, DATA_DIR, Path(__file__).resolve().parent, Path(__file__).resolve().parent.parent):
     if str(_p) not in sys.path:
         sys.path.insert(0, str(_p))
 
-# Top-level safe import hints so Vercel Python AST bundler always traces `skills/`
+# Import 4 Skills supporting BOTH structured `skills/` package and flat Vercel root
 try:
-    import skills.data_prep_skill  # noqa: F401
-    import skills.eda_skill  # noqa: F401
-    import skills.kpi_skill  # noqa: F401
-    import skills.diagnosis_skill  # noqa: F401
-    import skills.orchestrator  # noqa: F401
-except Exception:
-    pass
-
-DATA_DIR = DATA_ROOT / "Du_lieu" / "De_01"
+    from skills.data_prep_skill import (
+        SchemaValidationError,
+        load_reference_tables,
+        load_schema_mapping,
+    )
+    from skills.orchestrator import run_full_pipeline, run_replay_idempotency_test
+    _SKILLS_IMPORT_OK = True
+except ImportError:
+    try:
+        from data_prep_skill import (  # type: ignore[no-redef]
+            SchemaValidationError,
+            load_reference_tables,
+            load_schema_mapping,
+        )
+        from orchestrator import run_full_pipeline, run_replay_idempotency_test  # type: ignore[no-redef]
+        _SKILLS_IMPORT_OK = True
+    except ImportError:
+        _SKILLS_IMPORT_OK = False
 TMP_SESSIONS_ROOT = Path(tempfile.gettempdir()) / "da301_sessions"
 
 # Warm-container cache for immutable reference tables
@@ -72,8 +101,6 @@ _SCHEMA_CACHE: Optional[Dict[str, Dict[str, str]]] = None
 
 def _get_cached_refs():
     global _REFS_CACHE, _SCHEMA_CACHE
-    from skills.data_prep_skill import load_reference_tables, load_schema_mapping
-
     if _SCHEMA_CACHE is None:
         _SCHEMA_CACHE = load_schema_mapping(DATA_DIR)
     if _REFS_CACHE is None:
@@ -106,9 +133,6 @@ def _write_summary_text(session_dir: Path, payload: Dict[str, Any]) -> None:
 
 
 def _handle_run(body: Dict[str, Any]) -> Tuple[int, Dict[str, Any]]:
-    from skills.data_prep_skill import SchemaValidationError
-    from skills.orchestrator import run_full_pipeline
-
     schema_cache, refs_cache = _get_cached_refs()
     mode = body.get("mode", "default")
     session_id = uuid.uuid4().hex[:12]
@@ -168,8 +192,6 @@ def _handle_run(body: Dict[str, Any]) -> Tuple[int, Dict[str, Any]]:
 
 
 def _handle_replay() -> Tuple[int, Dict[str, Any]]:
-    from skills.orchestrator import run_replay_idempotency_test
-
     schema_cache, refs_cache = _get_cached_refs()
     rep = run_replay_idempotency_test(
         data_dir=DATA_DIR,
@@ -189,16 +211,16 @@ def _handle_failsafe() -> Tuple[int, Dict[str, Any]]:
 
 
 def _handle_audit() -> Tuple[int, Dict[str, Any]]:
-    ev_path = AUDIT_ROOT / "outputs" / "task5" / "test_evidence.json"
-    log_path = AUDIT_ROOT / "outputs" / "audit_bugfix_log.md"
-    evidence = json.loads(ev_path.read_text(encoding="utf-8")) if ev_path.exists() else {}
-    log_md = log_path.read_text(encoding="utf-8") if log_path.exists() else ""
+    ev_path = _find_first_existing(
+        ("outputs/task5/test_evidence.json", "task5/test_evidence.json", "test_evidence.json")
+    )
+    log_path = _find_first_existing(("outputs/audit_bugfix_log.md", "audit_bugfix_log.md"))
+    evidence = json.loads(ev_path.read_text(encoding="utf-8")) if ev_path else {}
+    log_md = log_path.read_text(encoding="utf-8") if log_path else ""
     return 200, {"evidence": evidence, "audit_bugfix_log_md": log_md}
 
 
 def _resolve_download_bytes(session_id: str, filename: str, mode: str) -> Tuple[int, bytes, str]:
-    from skills.orchestrator import run_full_pipeline
-
     safe_name = Path(filename).name
     session_dir = TMP_SESSIONS_ROOT / Path(session_id).name if session_id else TMP_SESSIONS_ROOT / "_stateless"
 
@@ -250,7 +272,7 @@ def _try_serve_static(path: str) -> Optional[Tuple[int, bytes, str]]:
     if ".." in rel:
         return None
     for root_cand in _search_roots():
-        for folder in ("public", "web"):
+        for folder in ("public", "web", "."):
             base = (root_cand / folder).resolve()
             target = (base / rel).resolve()
             if str(target).startswith(str(base)) and target.exists() and target.is_file():
@@ -332,8 +354,6 @@ def app(environ: Dict[str, Any], start_response: Callable) -> Iterable[bytes]:
 
         if method == "GET":
             if route in ("/api", "/api/index", "/api/health") or route.endswith("/health"):
-                here_dir = Path(__file__).resolve().parent
-                here_entries = sorted(p.name for p in here_dir.iterdir()) if here_dir.exists() else []
                 return _respond_json(
                     start_response,
                     200,
@@ -342,9 +362,8 @@ def app(environ: Dict[str, Any], start_response: Callable) -> Iterable[bytes]:
                         "service": "DA301 De 01 — Minh Quang Margin Diagnosis AI Agent",
                         "runtime": f"Python {sys.version.split()[0]} WSGI (100% stdlib)",
                         "dataset_ready": (DATA_DIR / "source_A.csv").exists() and (DATA_DIR / "source_B.csv").exists(),
-                        "skills_ready": (SKILLS_ROOT / "skills" / "orchestrator.py").exists(),
-                        "here": str(here_dir),
-                        "here_entries": here_entries,
+                        "skills_ready": _SKILLS_IMPORT_OK,
+                        "data_dir": str(DATA_DIR),
                     },
                 )
 
