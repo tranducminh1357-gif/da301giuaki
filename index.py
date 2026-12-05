@@ -37,6 +37,16 @@ ROOT = _find_project_root()
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+# Top-level safe import hints so Vercel Python AST bundler always traces `skills/`
+try:
+    import skills.data_prep_skill  # noqa: F401
+    import skills.eda_skill  # noqa: F401
+    import skills.kpi_skill  # noqa: F401
+    import skills.diagnosis_skill  # noqa: F401
+    import skills.orchestrator  # noqa: F401
+except Exception:
+    pass
+
 DATA_DIR = ROOT / "Du_lieu" / "De_01"
 TMP_SESSIONS_ROOT = Path(tempfile.gettempdir()) / "da301_sessions"
 
@@ -306,6 +316,7 @@ def app(environ: Dict[str, Any], start_response: Callable) -> Iterable[bytes]:
 
         if method == "GET":
             if route in ("/api", "/api/index", "/api/health") or route.endswith("/health"):
+                root_dirs = sorted(p.name for p in ROOT.iterdir()) if ROOT.exists() else []
                 return _respond_json(
                     start_response,
                     200,
@@ -314,6 +325,8 @@ def app(environ: Dict[str, Any], start_response: Callable) -> Iterable[bytes]:
                         "service": "DA301 De 01 — Minh Quang Margin Diagnosis AI Agent",
                         "runtime": f"Python {sys.version.split()[0]} WSGI (100% stdlib)",
                         "dataset_ready": (DATA_DIR / "source_A.csv").exists() and (DATA_DIR / "source_B.csv").exists(),
+                        "skills_ready": (ROOT / "skills" / "orchestrator.py").exists(),
+                        "root_entries": root_dirs,
                     },
                 )
 
