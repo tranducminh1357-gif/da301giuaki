@@ -1,2 +1,2 @@
-"""Root FastAPI entrypoint natively detected by Vercel Python runtime."""
-from web.app import app  # noqa: F401
+"""Root WSGI entrypoint natively detected by Vercel Python runtime."""
+from index import app, application  # noqa: F401

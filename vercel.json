@@ -6,5 +6,11 @@
       "maxDuration": 60,
       "excludeFiles": "{**/__pycache__/**,**/*.pyc}"
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/app.py"
+    }
+  ]
 }
