@@ -1,0 +1,28 @@
+# Python & pytest cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Temporary test workspaces & runtime logs
+tmp_test_workspace/
+*.log
+
+# Vercel local & env secrets
+.vercel/
+.env
+.env.local
+.env*.local
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

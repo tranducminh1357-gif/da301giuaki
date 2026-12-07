@@ -1,16 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "fluid": true,
   "functions": {
-    "api/**/*.py": {
-      "maxDuration": 30,
-      "includeFiles": "{Du_lieu/De_01/**,skills/**,outputs/task5/**,outputs/audit_bugfix_log.md}",
-      "excludeFiles": "{outputs/task2/**,outputs/task3/**,outputs/task4/**,tests/**,docs/**,scripts/**}"
+    "app.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{**/__pycache__/**,**/*.pyc}"
     }
-  },
-  "rewrites": [
-    {
-      "source": "/api/(.*)",
-      "destination": "/api/index.py?route=$1"
-    }
-  ]
+  }
 }
